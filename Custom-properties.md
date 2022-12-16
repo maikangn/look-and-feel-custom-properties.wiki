@@ -18,3 +18,6 @@ body {
   font-size: var(--fs-body);
   line-height: 2rem;
 }
+```
+
+# Media queries
