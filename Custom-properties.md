@@ -51,3 +51,24 @@ h2 {
 ```
 
 Met behulp van custom media queries heb ik de font-size van de body en headings aangepast als de width van de browser minder dan 767px is. Dus als voorbeeld verandert de ``<h1>`` lettergrootte van 2.5rem naar 2rem.
+
+## Structuur
+
+```css
+ /* Typografie tekst */
+ @font-face {
+  font-family: AvenirRoman;
+  src: url(../font/Avenir-roman.ttf);
+}
+
+@font-face {
+  font-family: AvenirMedium;
+  src: url(../font/Avenir-medium.ttf);
+}
+
+@font-face {
+  font-family: AvenirBlack;
+  src: url(../font/Avenir\ -black.ttf);
+}
+```
+Verder heb ik ook comments toegevoegd voor een betere structuur.
