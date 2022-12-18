@@ -1,4 +1,4 @@
-Ik heb ervoor gekozen om custom properties toe te passen op de Living Styleguide van de OBA op de typografie pagina. Omdat ik de typografie opdracht samen met Amber heb gemaakt, had zij op het begin al wat custom properties toegepast dus ik heb er nog meer toegevoegd. Eerst heb ik een variabele aangemaakt en daaraan een bijbehorende waarde aan gegeven.  De custom properties heb ik toegevoegd met de DRY methode met de kleuren en font-sizes.
+Ik heb ervoor gekozen om custom properties toe te passen op de Living Styleguide van de OBA op de typografie pagina (http://oba-styleguide.student.fdnd.nl/). Omdat ik de typografie opdracht samen met Amber heb gemaakt, had zij op het begin al wat custom properties toegepast dus ik heb er nog meer toegevoegd. Eerst heb ik een variabele aangemaakt en daaraan een bijbehorende waarde aan gegeven.  De custom properties heb ik toegevoegd met de DRY methode met de kleuren en font-sizes.
 
 ```css
 :root {
