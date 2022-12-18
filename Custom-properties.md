@@ -50,4 +50,4 @@ h2 {
 }
 ```
 
-Met behulp van custom media queries heb ik de font-size van de body en headings aangepast als de width van de browser minder dan 767px is. Dus als voorbeeld verandert de ``<h1>`` van 2.5rem naar 2rem.
+Met behulp van custom media queries heb ik de font-size van de body en headings aangepast als de width van de browser minder dan 767px is. Dus als voorbeeld verandert de ``<h1>`` lettergrootte van 2.5rem naar 2rem.
