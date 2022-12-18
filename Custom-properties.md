@@ -5,7 +5,9 @@ Ik heb ervoor gekozen om custom properties toe te passen op de Living Styleguide
   --title-color: #8b8b8b;
   --content-background: rgb(255, 255, 255);
   --content-text: #302B27;
-  --fs-body: 1.1rem;
+  --fs-content: 1.1rem;
+  --main-heading: 2.5rem;
+  --mid-heading: 2rem;
 }
 
 body {
@@ -14,9 +16,38 @@ body {
   font-family: 'Avenir', Arial, Helvetica, sans-serif;
   margin: 5em;
   max-width: 60em;
-  font-size: var(--fs-body);
+  font-size: var(--fs-content);
   line-height: 2rem;
+}
+
+h1{
+  font-family: AvenirBlack;
+  font-size: var(--main-heading);
+}
+
+h2{
+  font-family: AvenirBlack;
+  font-size: var(--mid-heading);
 }
 ```
 
 # Media queries
+
+```css
+@media only screen and (max-width: 767px){
+
+  body{
+    --fs-content: 0.9rem;
+  }
+
+  h1{
+   --main-heading: 2rem;
+ }
+ 
+ h2{
+   --mid-heading: 1.5rem;
+ }
+}
+```
+
+Met behulp van custom media queries heb ik de font-size van de body en headings aangepast als de width van de browser minder dan 767px is. Dus als voorbeeld verandert de ``<h1>`` van 2.5rem naar 2rem.
