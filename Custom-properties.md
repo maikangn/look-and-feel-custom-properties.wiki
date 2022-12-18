@@ -2,7 +2,6 @@ Ik heb ervoor gekozen om custom properties toe te passen op de Living Styleguide
 
 ```css
 :root {
-  --background-color: rgb(255, 255, 255);
   --title-color: #8b8b8b;
   --content-background: rgb(255, 255, 255);
   --content-text: #302B27;
