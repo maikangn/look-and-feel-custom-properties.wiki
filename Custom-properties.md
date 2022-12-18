@@ -20,12 +20,12 @@ body {
   line-height: 2rem;
 }
 
-h1{
+h1 {
   font-family: AvenirBlack;
   font-size: var(--main-heading);
 }
 
-h2{
+h2 {
   font-family: AvenirBlack;
   font-size: var(--mid-heading);
 }
@@ -36,15 +36,15 @@ h2{
 ```css
 @media only screen and (max-width: 767px){
 
-  body{
+  body {
     --fs-content: 0.9rem;
   }
 
-  h1{
+  h1 {
    --main-heading: 2rem;
  }
  
- h2{
+ h2 {
    --mid-heading: 1.5rem;
  }
 }
